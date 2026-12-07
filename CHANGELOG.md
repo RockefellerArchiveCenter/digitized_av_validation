@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.9](https://github.com/RockefellerArchiveCenter/digitized_av_validation/compare/v1.0.8...v1.0.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([8c3e35d](https://github.com/RockefellerArchiveCenter/digitized_av_validation/commit/8c3e35d7dd31b1f2603d5eb2cef52868a245ce92))
+* **deps:** Scheduled dependency updates ([8c3e35d](https://github.com/RockefellerArchiveCenter/digitized_av_validation/commit/8c3e35d7dd31b1f2603d5eb2cef52868a245ce92))
+* **deps:** Scheduled dependency updates ([c73461f](https://github.com/RockefellerArchiveCenter/digitized_av_validation/commit/c73461f3dcdc509ed8881e75ebf315217419db01))
+* **deps:** Scheduled dependency updates ([c73461f](https://github.com/RockefellerArchiveCenter/digitized_av_validation/commit/c73461f3dcdc509ed8881e75ebf315217419db01))
+* **deps:** Scheduled dependency updates ([60ba3bd](https://github.com/RockefellerArchiveCenter/digitized_av_validation/commit/60ba3bd0fb02215d24eea1c36a7641c52402f75c))
+
 ## [1.0.8](https://github.com/RockefellerArchiveCenter/digitized_av_validation/compare/v1.0.7...v1.0.8) (2026-11-19)
 
 
